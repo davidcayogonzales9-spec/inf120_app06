@@ -1,0 +1,90 @@
+object Form1: TForm1
+  Left = 1468
+  Height = 821
+  Top = 296
+  Width = 1054
+  Caption = 'EDITOR DE TEXTOS'
+  ClientHeight = 821
+  ClientWidth = 1054
+  DesignTimePPI = 192
+  Menu = MainMenu1
+  LCLVersion = '4.8.0.0'
+  OnCreate = FormCreate
+  object Memo1: TMemo
+    Left = 0
+    Height = 821
+    Top = 0
+    Width = 1054
+    Align = alClient
+    Lines.Strings = (
+      'Memo1'
+      'Hola. '
+      ''
+      'Como'
+      'estas.'
+    )
+    TabOrder = 0
+  end
+  object MainMenu1: TMainMenu
+    Left = 877
+    Top = 108
+    object MenuItem1: TMenuItem
+      Caption = 'Archivo'
+      object MenuItem4: TMenuItem
+        Caption = 'Nuevo'
+        OnClick = MenuItem4Click
+      end
+      object MenuItem5: TMenuItem
+        Caption = 'Abrir'
+        OnClick = MenuItem5Click
+      end
+      object MenuItem6: TMenuItem
+        Caption = 'Guardar'
+        OnClick = MenuItem6Click
+      end
+      object MenuItem7: TMenuItem
+        Caption = 'Guardar Como'
+        OnClick = MenuItem7Click
+      end
+      object Separator1: TMenuItem
+        Caption = '-'
+      end
+      object MenuItem8: TMenuItem
+        Caption = 'Salir'
+      end
+    end
+    object MenuItem2: TMenuItem
+      Caption = 'Editar'
+      object MenuItem9: TMenuItem
+        Caption = 'Contar Palabras'
+        OnClick = MenuItem9Click
+      end
+      object MenuItem10: TMenuItem
+        Caption = 'Contar Parrafos'
+        OnClick = MenuItem10Click
+      end
+      object MenuItem11: TMenuItem
+        Caption = 'Buscar Palabra'
+      end
+      object MenuItem12: TMenuItem
+        Caption = 'Reemplazar Palabra'
+      end
+    end
+    object MenuItem3: TMenuItem
+      Caption = 'Ayuda'
+      object MenuItem13: TMenuItem
+        Caption = 'Acerca de ...'
+      end
+    end
+  end
+  object OD: TOpenDialog
+    Filter = 'Todos|*.*|Textos|*.txt|Pascal|*.pas|Proyecto|*.lpr'
+    Left = 648
+    Top = 73
+  end
+  object SD: TSaveDialog
+    Filter = 'Todos|*.*|Textos|*.txt|Pascal|*.pas|Proyectos|*.lpr'
+    Left = 729
+    Top = 286
+  end
+end
